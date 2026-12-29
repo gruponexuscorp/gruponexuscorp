@@ -1,16 +1,21 @@
-## Hi there 👋
+Olá, eu sou o Lucas Salgado
 
-<!--
-**gruponexuscorp/gruponexuscorp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Full Stack com IA e fundador da Nexus Tech, em Armação dos Búzios, RJ.
 
-Here are some ideas to get you started:
+Trabalho com TI há mais de 12 anos, em suporte, redes e servidores. Hoje uso essa vivência para criar aplicativos e sistemas web que resolvem problemas da operação das empresas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Produtos publicados
+Nexus Patrol: rondas e segurança patrimonial
+Nexus Auto: gestão para oficinas
+Nexus Portaria: encomendas em condomínios
+Nexus Agenda: agendamento online
+
+Ver o portfólio completo, com telas e decisões técnicas →
+
+Tecnologias
+
+Flutter · Dart · React Native · Next.js · TypeScript · Supabase · PostgreSQL · Cloudflare
+
+Contato
+
+gruponexus.tech · suporte@gruponexus.tech
